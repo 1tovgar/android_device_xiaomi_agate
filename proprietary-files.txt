@@ -998,7 +998,6 @@ vendor/lib64/hw/gps.default.so
 vendor/lib64/libifcutils_mtk.so
 vendor/lib64/libviagpsrpc.so
 vendor/lib64/lbs_hidl_service-impl.so
-vendor/lib64/vendor.mediatek.hardware.lbs@1.0.so
 
 # HotwordEnrollment
 product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk
@@ -1307,7 +1306,6 @@ vendor/bin/netdagent
 vendor/etc/init/netdagent.rc
 vendor/etc/init/tetheroffloadservice.rc
 vendor/lib64/libforkexecwrap.so
-vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 
 # Thermal
 vendor/bin/mi_thermald
