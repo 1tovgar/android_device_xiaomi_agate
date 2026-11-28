@@ -398,6 +398,9 @@ PRODUCT_PACKAGES += \
     wpa_supplicant \
     hostapd
 
+PRODUCT_PACKAGES += \
+    wpa_supplicant.conf
+
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
 
