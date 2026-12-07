@@ -8,7 +8,7 @@ soong_namespace {
         "hardware/google/interfaces",
         "hardware/google/pixel",
         "hardware/google/pixel/power-libperfmgr",
-        "hardware/lineage/interfaces/power-libperfmgr",
+        "hardware/clover/interfaces/power-libperfmgr",
         "hardware/google/pixel/pixelstats",
         "vendor/xiaomi/agate",
     ],
